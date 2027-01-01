@@ -10,7 +10,7 @@
 
 [English](#wf-en) · [Español](#wf-es) · [Deutsch](#wf-de) · [日本語](#wf-ja) · [Français](#wf-fr) · [Português](#wf-pt) · [Русский](#wf-ru) · [Italiano](#wf-it) · [Nederlands](#wf-nl) · [Polski](#wf-pl) · [Türkçe](#wf-tr) · [Bahasa Indonesia](#wf-id) · [简体中文](#wf-zh) · [繁體中文](#wf-zh-hant) · [فارسی](#wf-fa) · [Čeština](#wf-cs) · [Tiếng Việt](#wf-vi) · [한국어](#wf-ko) · [العربية](#wf-ar) · [Українська](#wf-uk) · [Magyar](#wf-hu) · [Svenska](#wf-sv) · [Română](#wf-ro)
 
-[![World Foresight global news activity map](images/world-foresight.png)](https://worldforesight.com/)
+[![World Foresight global news activity map](world-foresight.png)](https://worldforesight.com/)
 
 ---
 
